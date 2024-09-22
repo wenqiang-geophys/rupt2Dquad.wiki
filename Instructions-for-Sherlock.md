@@ -1,6 +1,6 @@
 These instructions are specific for the Stanford GP229 Course. 
 
-### **Installation**
+# **Installation**
 After logging into Sherlock,
 
 `cd $SCRATCH`
