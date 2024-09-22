@@ -1,3 +1,36 @@
 These instructions are specific for the Stanford GP229 Course. 
 
 ### **Installation**
+After logging into Sherlock,
+
+`cd $SCRATCH`
+
+The `$SCRATCH` directory provides faster I/O (input/output), but contents there will be automatically purged every 90 days. So, if you want to save any content for use after this course, please remember to move them elsewhere.
+
+We obtain the code from GitHub:
+
+`git clone https://github.com/wenqiang-geophys/rupt2Dquad.git`
+
+Please make sure to use the command above as this will allow you to get additional files easily when we add them later in the quarter (See **Update the code** below).
+
+Change into the downloaded directory:
+
+`cd rupt2dquad`
+
+Compile the code by 
+
+`bash build_on_sherlock.sh`
+
+You may need to give the file execute permission:
+
+`chmod +x build_on_sherlock.sh`
+
+After a successful build, an executable `exe_solver` should appear in the `bin` directory. 
+
+
+
+
+
+
+
+
