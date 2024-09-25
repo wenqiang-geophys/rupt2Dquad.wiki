@@ -37,6 +37,9 @@ You may need to give the file execute permission:
 
 After a successful build, an executable `exe_solver` should appear in the `bin` directory. 
 
+**# Run**
+
+
 
 
 
