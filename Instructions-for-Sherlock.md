@@ -48,7 +48,20 @@ To run the code, we simply submit a batch job to Sherlock's job scheduler
 Within `submit.sh` you can find several useful settings for running the code:
 
 `job-name` helps you to find the job on a list of jobs running on Sherlock.
-`output` gives  
+
+`output` returns a slurm file which may contain valuable information if the job fails.
+
+`ntasks` number of MPI processes requested. For our problem size, 1 task per partitioned mesh (number of mesh files in the `data` folder, should be enough. 
+
+`ntasks-per-node` how to split the number of tasks among different nodes. For this example, when `ntasks-per-node` = `ntasks`, we enforce all tasks to be on the same node. This can reduce communication overhead, but may increase queueing time. 
+
+`cpus-per-task` number of cpus to use per task. Keep to 1.  A node has many CPUs (32 for a standard Sherlock node).
+
+`time` time requested for the job. Adjust as needed.
+
+`partition` the Sherlock partition to run the job. Keep to `serc` for Stanford Earth Research Computing. 
+
+
 
 
 
