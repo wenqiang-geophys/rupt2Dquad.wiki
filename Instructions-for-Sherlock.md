@@ -38,6 +38,10 @@ You may need to give the file execute permission:
 After a successful build, an executable `exe_solver` should appear in the `bin` directory. 
 
 # Running
+These instructions are for the example `tpv14` within the `gp229` folder. 
+
+As the course progresses, we will put more simulation cases into the `gp229` folder. 
+
 
 
 
