@@ -107,12 +107,11 @@ and
 *The output of plot(t,v(170,:))*
 
 
+If you encounter an error `Unrecognized function or variable`, you may run 
 
+`addpath(genpath('../../mscripts'))`
 
-
-addpath(genpath('../../mscripts'))
-
-
+on the MATLAB command line, or add it to the beginning of the plotting script.  
 
 
 
