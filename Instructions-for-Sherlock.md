@@ -61,8 +61,13 @@ Within `submit.sh` you can find several useful settings for running the code:
 
 `partition` the Sherlock partition to run the job. Keep to `serc` for Stanford Earth Research Computing. 
 
+Once the job is submitted, use 
 
+`squeue -u <YourSUNetID>`
 
+to check the job status. It will show up with `Name` as in the `submit.sh` file. If you would like to cancel the job before it finishes running, note its `JOBID` and 
+
+`scancel JOBID`
 
 
 
