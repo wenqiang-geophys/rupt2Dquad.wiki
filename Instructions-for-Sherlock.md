@@ -5,6 +5,7 @@ These instructions are specific for the Stanford GP229 Course.
 The `-X` is necessary for enabling X11 graphics forwarding. 
 
 After logging in, you will be on a login node that is unsuitable for any computing work. We request an interactive compute node with
+
 `sdev -p serc -t 01:10:10`
 
 which will grant us an interactive compute node in the `serc` partition with time limit for 1 hour and 10 minutes and 10 seconds. Adjust the time as needed.
