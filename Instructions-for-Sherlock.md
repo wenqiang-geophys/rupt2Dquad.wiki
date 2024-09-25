@@ -118,6 +118,13 @@ Within the `rupt2dquad` directory:
 
 `git pull`
 
+Although we won't do much coding, if you decide to track your changes on your local repo with `git add` and `git commit`, you might encounter merge conflicts with the remote repo. You can deal with them however you like as it's your local repo. To avoid having to deal with this, simply don't track your changes with `git` for this class. 
+
+A second way to get the updated files is just to download them from the repo on this website, and upload them to Sherlock:
+`rsync -avP new_folder <YourSUNetID>@dtn.sherlock.stanford.edu:$SCRATCH/rupt2dquad/gp229/`
+
+
+
 
 
 
