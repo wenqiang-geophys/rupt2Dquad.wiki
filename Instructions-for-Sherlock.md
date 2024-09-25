@@ -47,7 +47,8 @@ To run the code, we simply submit a batch job to Sherlock's job scheduler
 
 Within `submit.sh` you can find several useful settings for running the code:
 
-`--job-name` gives 
+`job-name` helps you to find the job on a list of jobs running on Sherlock.
+`output` gives  
 
 
 
