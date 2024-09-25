@@ -113,6 +113,12 @@ If you encounter an error `Unrecognized function or variable`, you may run
 
 on the MATLAB command line, or add it to the beginning of a plotting script.  
 
+# Updating the code
+Within the `rupt2dquad` directory:
+
+`git pull`
+
+
 
 
 
