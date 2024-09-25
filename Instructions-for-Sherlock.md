@@ -38,9 +38,23 @@ You may need to give the file execute permission:
 After a successful build, an executable `exe_solver` should appear in the `bin` directory. 
 
 # Running
-These instructions are for the example `tpv14` within the `gp229` folder. 
+Locate the `gp229` directory within `rupt2dquad`. This is where we will be putting in more simulation cases for your homework in the future. For now, let's learn how to run the code with the example `tpv14`.
 
-As the course progresses, we will put more simulation cases into the `gp229` folder. 
+`cd gp229/tpv14/`
+
+To run the code, we simply submit a batch job to Sherlock's job scheduler
+`sbatch submit.sh`
+
+Within `submit.sh` you can find several useful settings for running the code:
+
+`--job-name` gives 
+
+
+
+
+
+
+
 
 
 
