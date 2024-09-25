@@ -10,7 +10,7 @@ After logging in, you will be on a login node that is unsuitable for any computi
 
 which will grant us an interactive compute node in the `serc` partition with time limit for 1 hour and 10 minutes and 10 seconds. Adjust the time as needed, but keep in mind you may have to wait longer if you ask for more time.
 
-# **Installation**
+# Installation
 After logging into Sherlock and requesting an interactive compute node,
 
 `cd $SCRATCH`
@@ -37,7 +37,7 @@ You may need to give the file execute permission:
 
 After a successful build, an executable `exe_solver` should appear in the `bin` directory. 
 
-#** Running**
+# Running
 
 
 
