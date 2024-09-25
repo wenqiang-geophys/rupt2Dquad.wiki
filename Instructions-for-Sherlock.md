@@ -102,7 +102,11 @@ and
 
 `figure;plot(t,v(170,:))`
 
-figure;plot(x,v(:,100))
+
+![t_v170](https://github.com/user-attachments/assets/9cca6aed-354d-4cd1-bde8-7af3009f1243)
+*The output of plot(t,v(170,:))*
+
+
 
 
 
