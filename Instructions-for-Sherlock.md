@@ -8,7 +8,7 @@ After logging in, you will be on a login node that is unsuitable for any computi
 
 `sdev -p serc -t 01:10:10`
 
-which will grant us an interactive compute node in the `serc` partition with time limit for 1 hour and 10 minutes and 10 seconds. Adjust the time as needed.
+which will grant us an interactive compute node in the `serc` partition with time limit for 1 hour and 10 minutes and 10 seconds. Adjust the time as needed, but keep in mind you may have to wait longer if you ask for more time.
 
 # **Installation**
 After logging into Sherlock and requesting an interactive compute node,
