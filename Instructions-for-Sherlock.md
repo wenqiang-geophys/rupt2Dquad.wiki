@@ -94,7 +94,7 @@ Then, try
 
 `draw_fault`
 
-![The output of `draw_fault`](https://github.com/user-attachments/assets/b0c537b7-ff4c-42f5-9c7b-0142d82e2570)
+![draw_fault](https://github.com/user-attachments/assets/b0c537b7-ff4c-42f5-9c7b-0142d82e2570)
 *The output of `draw_fault`*
 
 
