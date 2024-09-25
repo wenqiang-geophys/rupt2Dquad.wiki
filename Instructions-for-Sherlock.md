@@ -65,9 +65,55 @@ Once the job is submitted, use
 
 `squeue -u <YourSUNetID>`
 
-to check the job status. It will show up with `Name` as in the `submit.sh` file. If you would like to cancel the job before it finishes running, note its `JOBID` and 
+to check the job status. It will show up with `NAME` as in the `submit.sh` file. If you would like to cancel the job before it finishes running, note its `JOBID` and 
 
 `scancel JOBID`
+
+# Analyzing simulation results
+We provide MATLAB scripts to plot and analyze the simulation results. Feel free to do this step with Python. 
+
+On an interactive compute node, first load MATLAB
+
+`ml matlab`
+
+Then start it with 
+
+`matlab` (if you want the GUI, which can be very slow, not recommended)
+
+or
+
+`matlab -nodesktop -nosplash` (this still allows graphics forwarding)
+
+On the MATLAB command line, type
+
+`draw_wave` (without the `.m`)
+
+to visualize the fault slip.
+
+Then, try 
+
+`draw_fault`
+
+![The output of `draw_fault`](https://github.com/user-attachments/assets/b0c537b7-ff4c-42f5-9c7b-0142d82e2570)
+
+
+and 
+
+`figure;plot(t,v(170,:))`
+
+figure;plot(x,v(:,100))
+
+
+
+addpath(genpath('../../mscripts'))
+
+
+
+
+
+
+
+
 
 
 
