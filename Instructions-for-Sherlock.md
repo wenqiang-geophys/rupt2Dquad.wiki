@@ -139,4 +139,3 @@ Within the `rupt2dquad` directory:
 
 
 
-
