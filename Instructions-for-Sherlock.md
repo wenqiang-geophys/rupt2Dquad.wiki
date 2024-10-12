@@ -72,17 +72,24 @@ to check the job status. It will show up with `NAME` as in the `submit.sh` file.
 
 ## Changing simulation parameters
 Often times you will need to change one or multiple simulation parameters. When doing this, first make sure your working directory, e.g. `hw3_p2`, doesn't contain a `data` directory, which stores the mesh and output used for a previous simulation. I recommend simply renaming this folder with an intuitive name such as:
+
 `cp -r data data_tau2_63MPa`
+
 to indicate the parameters used for this previous simulation. After renaming, delete the `data` folder. Now we are ready to change parameters. 
 
 On an interactive compute node, first load the necessary modules:
-`ml matlab metis`
-Then, navigate to the `rupt2Dquad` home directory and run 
-`bash setenv.sh`
-Back in your working directory, e.g. `hw3_p2`, use your favorite text editor, such as `vim` to change the parameters labelled for you to explore in `conf_stress.m`. Then, use MATLAB to run `run_preprocess.m`. This generates the `data` folder with the pre-generated finite-element  mesh populated with the correct values according to the settings in `conf_stress.m`. Now, without changing the name of the `data` folder, 
-`sbatch submit.sh`
-should submit this job. 
 
+`ml matlab metis`
+
+Then, navigate to the `rupt2Dquad` home directory and run 
+
+`bash setenv.sh`
+
+Back in your working directory, e.g. `hw3_p2`, use your favorite text editor, such as `vim` to change the parameters labelled for you to explore in `conf_stress.m`. Then, use MATLAB to run `run_preprocess.m`. This generates the `data` folder with the pre-generated finite-element  mesh populated with the correct values according to the settings in `conf_stress.m`. Now, without changing the name of the `data` folder, 
+
+`sbatch submit.sh`
+
+should submit this job. 
 
 # Analyzing simulation results
 We provide MATLAB scripts to plot and analyze the simulation results. Feel free to do this step with Python. 
